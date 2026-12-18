@@ -14,7 +14,7 @@ Custom Wrap Design is open Monday–Saturday, 9:00 AM – 6:00 PM, and closed on
 
 ## How much does PPF cost at Custom Wrap Design?
 
-Published PPF ranges at Custom Wrap Design are: Partial $1,200–$2,000, Full Front $2,500–$4,000, and Full Body $5,000–$6,500. The exact price depends on the vehicle and coverage and is quoted after inspection.
+Published PPF ranges at Custom Wrap Design are: Partial $1,200–$2,000, Full Front $2,500–$4,000, Track Pack $3,000–$5,000, and Full Body $5,000–$6,500. The exact price depends on the vehicle and coverage and is quoted after inspection.
 
 ## How long is the PPF warranty?
 
