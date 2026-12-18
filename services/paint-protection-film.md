@@ -16,6 +16,7 @@ Custom Wrap Design installs paint protection film from XPEL, 3M, Avery Dennison,
 
 - Partial PPF: $1,200–$2,000
 - Full Front PPF: $2,500–$4,000
+- Track Pack PPF: $3,000–$5,000
 - Full Body PPF: $5,000–$6,500
 
 Exact pricing depends on the vehicle, panel coverage and film selected, and is quoted after inspection.
